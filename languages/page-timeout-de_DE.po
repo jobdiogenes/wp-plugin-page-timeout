@@ -1,0 +1,52 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Page Expiration Redirect 1.3.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 19:31-0300\n"
+"PO-Revision-Date: 2026-12-16 19:31-0300\n"
+"Last-Translator: \n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: page-expiration-redirect\n"
+
+#. Plugin Name of the plugin
+msgid "Page Expiration Redirect"
+msgstr "Weiterleitung bei Seitenablauf"
+
+#. Description of the plugin
+msgid "Adds an expiration date and custom redirect URL to pages in Quick Edit and redirects visitors sitewide once expired."
+msgstr "Fügt Seiten in der Schnellbearbeitung ein Ablaufdatum sowie eine benutzerdefinierte Weiterleitungs-URL hinzu und leitet Besucher nach Ablauf websiteweit weiter."
+
+msgid "Page Expiration Date"
+msgstr "Ablaufdatum der Seite"
+
+msgid "Redirect after (Site Time):"
+msgstr "Weiterleiten nach (Website-Zeit):"
+
+msgid "Leave blank for no limit."
+msgstr "Leer lassen für kein Zeitlimit."
+
+msgid "Custom Redirect URL:"
+msgstr "Benutzerdefinierte Weiterleitungs-URL:"
+
+msgid "Leave blank to use the global Destination URL."
+msgstr "Leer lassen, um die globale Ziel-URL zu verwenden."
+
+msgid "Page Expiration Settings"
+msgstr "Einstellungen für Seitenablauf"
+
+msgid "Page Expiration"
+msgstr "Seitenablauf"
+
+msgid "Global Redirect Behavior"
+msgstr "Globales Weiterleitungsverhalten"
+
+msgid "Destination URL"
+msgstr "Ziel-URL"
+
+msgid "Visitors will be redirected here (302) when a page expires."
+msgstr "Besucher werden hierher weitergeleitet (302), wenn eine Seite abläuft."

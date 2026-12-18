@@ -1,0 +1,52 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Page Expiration Redirect 1.3.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 19:31-0300\n"
+"PO-Revision-Date: 2026-12-16 19:31-0300\n"
+"Last-Translator: \n"
+"Language-Team: Spanish (Spain)\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: page-expiration-redirect\n"
+
+#. Plugin Name of the plugin
+msgid "Page Expiration Redirect"
+msgstr "Redirección por caducidad de página"
+
+#. Description of the plugin
+msgid "Adds an expiration date and custom redirect URL to pages in Quick Edit and redirects visitors sitewide once expired."
+msgstr "Añade una fecha de caducidad y una URL de redirección personalizada a las páginas en Edición rápida y redirige a los visitantes en todo el sitio una vez caducadas."
+
+msgid "Page Expiration Date"
+msgstr "Fecha de caducidad de la página"
+
+msgid "Redirect after (Site Time):"
+msgstr "Redirigir después de (hora del sitio):"
+
+msgid "Leave blank for no limit."
+msgstr "Déjalo en blanco para no establecer límite."
+
+msgid "Custom Redirect URL:"
+msgstr "URL de redirección personalizada:"
+
+msgid "Leave blank to use the global Destination URL."
+msgstr "Déjalo en blanco para usar la URL de destino global."
+
+msgid "Page Expiration Settings"
+msgstr "Ajustes de caducidad de página"
+
+msgid "Page Expiration"
+msgstr "Caducidad de página"
+
+msgid "Global Redirect Behavior"
+msgstr "Comportamiento global de redirección"
+
+msgid "Destination URL"
+msgstr "URL de destino"
+
+msgid "Visitors will be redirected here (302) when a page expires."
+msgstr "Los visitantes serán redirigidos aquí (302) cuando caduque una página."
